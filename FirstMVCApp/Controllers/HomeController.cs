@@ -6,6 +6,9 @@ namespace FirstMVCApp.Controllers
 {
     public class HomeController : Controller
     {
+        //Get:BaseUrl/Home/Index
+        //Get:BaseUrl/Home
+        //Get:BaseUrl
         public IActionResult Index()
         {
             return View();
